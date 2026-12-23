@@ -1,0 +1,1170 @@
+
+* { box-sizing: border-box; }
+
+html,body { margin: 0; background: #fff0e1; -webkit-font-smoothing: antialiased; }
+
+p,h1,h2,h3,figure { margin: 0; padding: 0; }
+
+mark { background: transparent; color: inherit; }
+
+.typeset { display:flex; flex-direction:column; flex-shrink:0; }
+
+.typeset > p + p { margin-top: var(--paragraph-spacing,0); }
+
+.main-group {
+  min-width: 430px;
+  max-width: 430px;
+  height: min-content;
+  overflow: clip;
+  background-color: #fff0e1;
+  flex-flow: column;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 0;
+  width: 430px;
+  padding: 0;
+  display: flex;
+  position: relative;
+}
+
+.sub-group {
+  background-color: #fff0e1;
+  flex-flow: column;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 0;
+  width: 100%;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: visible;
+}
+
+.section-1-details-event, .event {
+  flex-flow: column;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 0;
+  width: 100%;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: visible;
+}
+
+.details {
+  z-index: 1;
+  flex: none;
+  gap: 10px;
+  width: 101%;
+  height: 1782px;
+  position: absolute;
+  top: 0;
+  left: -3px;
+  overflow: visible;
+}
+
+.main-1-details {
+  z-index: 1;
+  background-color: #f7e8d4;
+  flex-flow: column;
+  flex: none;
+  place-content: center;
+  align-items: center;
+  gap: 0;
+  width: 100%;
+  padding: 0;
+  display: flex;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0%;
+  overflow: visible;
+}
+
+.couple-name {
+  z-index: 9;
+  flex-flow: column;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 0;
+  width: 100%;
+  height: min-content;
+  padding: 0 24px;
+  display: flex;
+  position: absolute;
+  top: 94px;
+  left: 50%;
+  overflow: visible;
+  transform: translate(-50%);
+}
+
+.groom, .joining-text, .bride {
+  white-space: pre-wrap;
+  word-break: break-word;
+  word-wrap: break-word;
+  z-index: 10;
+  flex: none;
+  width: 100%;
+  height: auto;
+  position: relative;
+}
+
+.invitation-details {
+  z-index: 10;
+  flex-flow: column;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 0;
+  width: 100%;
+  height: min-content;
+  padding: 0 64px 24px;
+  display: flex;
+  position: absolute;
+  top: 920px;
+  left: 0;
+  overflow: visible;
+}
+
+.god-details {
+  flex-flow: column;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  height: min-content;
+  padding: 30px 0 2px;
+  display: flex;
+  position: relative;
+  overflow: visible;
+}
+
+.god-photo {
+  aspect-ratio: .725922;
+  z-index: 10;
+  flex: none;
+  width: 55px;
+  height: auto;
+  position: relative;
+  overflow: visible;
+}
+
+.vakratunda-shlok {
+  white-space: normal;
+  flex: none;
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  min-height: 39px;
+  position: relative;
+}
+
+.family-details {
+  flex-flow: column;
+  flex: none;
+  place-content: center space-evenly;
+  align-items: center;
+  width: 100%;
+  max-width: 290px;
+  height: 379px;
+  padding: 0;
+  display: flex;
+  position: relative;
+  overflow: visible;
+}
+
+.heavenly-heading, .heavenly-names, .invitation-text-para, .bride-parents, .timeline-subtext {
+  z-index: 10;
+  flex: none;
+  width: 100%;
+  height: auto;
+  position: relative;
+  text-wrap: pretty;
+}
+
+.groom-name, .groom-parents-name, .bride-name, .timeline-heading {
+  z-index: 10;
+  flex: none;
+  width: 100%;
+  height: auto;
+  position: relative;
+  text-wrap: balance;
+}
+
+.joining-word {
+  white-space: pre-wrap;
+  word-break: break-word;
+  word-wrap: break-word;
+  z-index: 10;
+  flex: none;
+  width: 100%;
+  height: auto;
+  position: relative;
+  overflow: visible;
+}
+
+.sky-clound-sun-bird-bell, .temple-background {
+  flex-flow: column;
+  flex: none;
+  place-content: flex-start;
+  align-items: flex-start;
+  gap: 0;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  display: flex;
+  position: absolute;
+  top: 0;
+  left: 0;
+  overflow: visible;
+}
+
+.sky {
+  z-index: -1;
+  flex: none;
+  height: 802px;
+  position: absolute;
+  top: -1px;
+  left: 0;
+  right: 0;
+  overflow: visible;
+}
+
+.sun {
+  z-index: 6;
+  flex: none;
+  width: auto;
+  height: 149px;
+  position: absolute;
+  top: 302px;
+  left: 43%;
+  overflow: visible;
+  transform: translate(-50%);
+}
+
+.mountain {
+  aspect-ratio: 1.01036;
+  z-index: 7;
+  flex: none;
+  width: 100%;
+  height: auto;
+  position: absolute;
+  top: 336px;
+  left: 0;
+  overflow: visible;
+}
+
+.cloud {
+  aspect-ratio: 1.23967;
+  z-index: 6;
+  flex: none;
+  height: auto;
+  position: absolute;
+  top: 90px;
+  left: 0;
+  right: -1px;
+  overflow: visible;
+}
+
+.birds {
+  z-index: 5;
+  flex: none;
+  width: 100%;
+  height: 28%;
+  position: absolute;
+  top: -1px;
+  left: 0%;
+}
+
+.bell-frame {
+  aspect-ratio: 1.95759;
+  z-index: 8;
+  flex: none;
+  height: auto;
+  position: absolute;
+  top: 0;
+  left: -6px;
+  right: -6px;
+  overflow: visible;
+}
+
+.bell-1 {
+  z-index: 9;
+  flex: none;
+  width: 52px;
+  height: 181px;
+  position: absolute;
+  top: -1px;
+  left: calc(83.59% - 26px);
+}
+
+.bell-2 {
+  z-index: 9;
+  flex: none;
+  width: 43px;
+  height: 181px;
+  position: absolute;
+  top: -1px;
+  left: 36px;
+}
+
+.bell-3 {
+  z-index: 9;
+  flex: none;
+  width: 37px;
+  height: 137px;
+  position: absolute;
+  top: 0;
+  left: 12px;
+}
+
+.bell-4 {
+  z-index: 9;
+  flex: none;
+  width: 46px;
+  height: 121px;
+  position: absolute;
+  top: 15px;
+  left: calc(89.49% - 23px);
+}
+
+.temple {
+  aspect-ratio: .274386;
+  z-index: 9;
+  flex: none;
+  height: auto;
+  position: absolute;
+  top: 348px;
+  left: -1px;
+  right: -1px;
+  overflow: visible;
+}
+
+.flag {
+  z-index: 7;
+  flex: none;
+  width: 12%;
+  height: auto;
+  position: absolute;
+  top: 313px;
+  left: 54%;
+  transform: translate(-50%);
+}
+
+.flag-rod {
+  z-index: 7;
+  flex: none;
+  width: 58px;
+  height: 61px;
+  position: absolute;
+  top: 316px;
+  left: calc(50.11% - 29px);
+}
+
+.adjust-peacock-spacer {
+  pointer-events: none;
+  flex-flow: column;
+  flex: none;
+  place-content: flex-start;
+  align-items: flex-start;
+  gap: 0;
+  width: 100%;
+  height: 911px;
+  padding: 0;
+  display: flex;
+  position: relative;
+}
+
+.timeline {
+  height: min-content;
+  overflow: clip;
+  z-index: 2;
+  background-color: #fff0;
+  flex-flow: column;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 0;
+  width: 101%;
+  padding: 0;
+  display: flex;
+  position: relative;
+}
+
+.peacock-background {
+  flex-flow: column;
+  flex: none;
+  place-content: flex-start;
+  align-items: flex-start;
+  gap: 0;
+  width: 100%;
+  height: 78%;
+  padding: 0;
+  display: flex;
+  position: absolute;
+  top: 0;
+  left: 0%;
+}
+
+.peacock-background-2 {
+  z-index: 1;
+  flex: none;
+  height: auto;
+  position: absolute;
+  top: 329px;
+  left: -1px;
+  right: -1px;
+  overflow: visible;
+}
+
+.peacock-pillar-background {
+  z-index: 0;
+  flex: none;
+  height: auto;
+  position: absolute;
+  top: 231px;
+  left: -1px;
+  right: -1px;
+  overflow: visible;
+}
+
+.event-main-group {
+  z-index: 9;
+  flex-flow: column;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+  height: min-content;
+  padding: 949px 24px 0;
+  display: flex;
+  position: relative;
+}
+
+.event-heading {
+  flex-flow: column;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 12px;
+  width: 78%;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+}
+
+.all-events {
+  flex-flow: wrap;
+  flex: none;
+  place-content: center;
+  align-items: center;
+  gap: 31px 16px;
+  width: 81%;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+}
+
+.event-card {
+  z-index: 9;
+  flex-flow: column;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 0;
+  width: 148px;
+  height: min-content;
+  min-height: 229px;
+  padding: 37px 12px 70px;
+  display: flex;
+  position: relative;
+  overflow: visible;
+}
+
+.event-card-data {
+  min-height: 115px;
+  max-height: 122px;
+  overflow: clip;
+  flex-flow: column;
+  flex: none;
+  place-content: center;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 0;
+  display: flex;
+  position: relative;
+}
+
+.event-title {
+  flex: none;
+  width: 100%;
+  height: auto;
+  max-height: 56px;
+  overflow: clip;
+  position: relative;
+  text-wrap: balance;
+}
+.event-title p {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+
+.event-details {
+  flex-flow: column;
+  flex: none;
+  place-content: flex-start;
+  align-items: center;
+  gap: 0;
+  width: 100%;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+}
+
+.event-date, .event-venue, .event-time {
+  flex: none;
+  width: 100%;
+  height: auto;
+  position: relative;
+  text-wrap: pretty;
+}
+.event-date p, .event-venue p, .event-time p { text-align: center; color: #5f250f; }
+.event-venue p {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+}
+.event-venue[hidden], .event-time[hidden] { display: none; }
+
+.lotus-icon-event {
+  aspect-ratio: 2.54167;
+  z-index: 10;
+  flex: none;
+  width: 166px;
+  height: auto;
+  position: relative;
+  overflow: visible;
+}
+
+.section-2-meet-photo, .section-3-location-countdown {
+  height: min-content;
+  overflow: clip;
+  flex-flow: column;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 0;
+  width: 100%;
+  padding: 0;
+  display: flex;
+  position: relative;
+}
+
+.main-group-meet {
+  height: min-content;
+  overflow: clip;
+  z-index: 3;
+  flex-flow: column;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+  padding: 523px 0 10px;
+  display: flex;
+  position: relative;
+  box-shadow: inset 0 -3px #fff0e1;
+}
+
+.mandap-background {
+  pointer-events: none;
+  transform-origin: center top;
+  z-index: 0;
+  flex: none;
+  width: 100%;
+  height: auto;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.meet-heading, .meet-story-group {
+  z-index: 1;
+  flex-flow: column;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 0;
+  width: 100%;
+  height: min-content;
+  padding: 0 24px;
+  display: flex;
+  position: relative;
+}
+
+.meet-couple-heading {
+  white-space: pre-wrap;
+  word-break: break-word;
+  word-wrap: break-word;
+  z-index: 2;
+  flex: none;
+  width: 100%;
+  height: auto;
+  position: relative;
+}
+
+.frame-background {
+  aspect-ratio: .812332;
+  z-index: 2;
+  flex: none;
+  gap: 0;
+  width: 337px;
+  height: auto;
+  position: relative;
+  overflow: visible;
+}
+
+.meet-story-text {
+  z-index: 1;
+  flex: none;
+  width: 275px;
+  height: auto;
+  position: absolute;
+  top: 145px;
+  left: 31px;
+}
+
+.scroll-photos {
+  z-index: 1;
+  flex-flow: column;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+}
+
+.photo-gallery {
+  z-index: 2;
+  flex: none;
+  width: 100%;
+  height: 331px;
+  position: relative;
+}
+
+.photo-gallery-text {
+  white-space: pre-wrap;
+  word-break: break-word;
+  word-wrap: break-word;
+  z-index: 3;
+  flex: none;
+  width: 100%;
+  height: auto;
+  position: absolute;
+  top: 202px;
+  left: 0;
+}
+
+.couple-photo-venue-background {
+  height: min-content;
+  overflow: clip;
+  z-index: 4;
+  flex-flow: column;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 0;
+  width: 100%;
+  padding: 0;
+  display: flex;
+  position: relative;
+}
+
+.main-couple-photo {
+  height: 89%;
+  overflow: clip;
+  z-index: 0;
+  flex: none;
+  width: 100%;
+  position: absolute;
+  top: 10px;
+  left: 0;
+}
+
+.background-images {
+  height: min-content;
+  overflow: clip;
+  z-index: 1;
+  flex-flow: column;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 0;
+  width: 100%;
+  padding: 0;
+  display: flex;
+  position: relative;
+}
+
+.venue-background-photo-frame-arch {
+  z-index: 1;
+  flex: none;
+  width: 100%;
+  height: auto;
+  position: relative;
+  overflow: visible;
+}
+
+.main-group-location {
+  height: min-content;
+  overflow: clip;
+  z-index: 4;
+  background-color: #fff0;
+  flex-flow: column;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 0;
+  width: 100%;
+  padding: 0;
+  display: flex;
+  position: relative;
+}
+
+.sub-group-location {
+  z-index: 2;
+  flex-flow: column;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 0;
+  width: 100%;
+  height: min-content;
+  padding: 30px 0 0;
+  display: flex;
+  position: relative;
+}
+
+.content-group-location {
+  flex-flow: column;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 48px;
+  width: 100%;
+  height: min-content;
+  padding: 0;
+  display: flex;
+  position: relative;
+}
+
+.map {
+  z-index: 1;
+  flex-flow: column;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  height: min-content;
+  padding: 0 24px;
+  display: flex;
+  position: relative;
+}
+
+.map-heading {
+  white-space: pre-wrap;
+  word-break: break-word;
+  word-wrap: break-word;
+  z-index: 1;
+  flex: none;
+  width: 100%;
+  height: auto;
+  position: relative;
+}
+
+.map-details {
+  z-index: 1;
+  flex: none;
+  width: 100%;
+  height: auto;
+  position: relative;
+}
+
+.rsvp {
+  z-index: 1;
+  flex-flow: column;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+  height: min-content;
+  padding: 0 24px;
+  display: flex;
+  position: relative;
+}
+
+.top-design-image, .bottom-design-image {
+  aspect-ratio: 6.1;
+  flex: none;
+  width: 100%;
+  height: auto;
+  position: relative;
+  overflow: visible;
+}
+
+.rsvp-form {
+  z-index: 10;
+  flex: none;
+  width: 100%;
+  height: auto;
+  position: relative;
+}
+
+.elephant-photo {
+  height: min-content;
+  min-height: 540px;
+  overflow: clip;
+  z-index: 1;
+  flex-flow: column;
+  flex: none;
+  place-content: center flex-start;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  padding: 0 24px 240px;
+  display: flex;
+  position: relative;
+}
+
+.heading, .sub-text {
+  white-space: pre-wrap;
+  word-break: break-word;
+  word-wrap: break-word;
+  z-index: 3;
+  flex: none;
+  width: 100%;
+  max-width: 260px;
+  height: auto;
+  position: relative;
+}
+
+.countdown-divider {
+  aspect-ratio: 17.8235;
+  z-index: 3;
+  flex: none;
+  width: 214px;
+  height: auto;
+  position: relative;
+  overflow: visible;
+}
+
+.countdown-timer {
+  z-index: 3;
+  flex: none;
+  width: auto;
+  height: auto;
+  position: relative;
+}
+
+.type-akash {
+  font-family: "Gelgira Regular", "Gelgira Regular Placeholder", sans-serif;
+  font-size: calc(1rem * 5.375);
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: 0em;
+  line-height: 1em;
+  text-align: center;
+  color: #666;
+  font-feature-settings: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on;
+  text-transform: none;
+  --paragraph-spacing: 20px;
+}
+
+.type-weds {
+  font-family: "Omeliana Regular", "Omeliana Regular Placeholder", sans-serif;
+  font-size: calc(1rem * 2.5);
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: 0em;
+  line-height: 1em;
+  text-align: center;
+  color: #666;
+  font-feature-settings: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on;
+  text-transform: none;
+  --paragraph-spacing: 20px;
+}
+
+.type- {
+  font-family: "Noto Serif Devanagari", "Noto Serif Devanagari Placeholder", serif;
+  font-size: calc(1rem * .75);
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: 0em;
+  line-height: 1.2em;
+  text-align: start;
+  color: #000;
+  font-feature-settings: normal;
+  text-transform: none;
+  --paragraph-spacing: 20px;
+}
+
+.type--detail {
+  font-family: "Tiro Devanagari Marathi", "Tiro Devanagari Marathi Placeholder", serif;
+  font-size: calc(1rem * .75);
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: 0em;
+  line-height: 1.2em;
+  text-align: center;
+  color: #5f250f;
+  font-feature-settings: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on;
+  text-transform: none;
+  --paragraph-spacing: 0px;
+}
+
+.type-with-the-heavenly-blessings-from {
+  font-family: "Minion Pro Bold", "Minion Pro Bold Placeholder", sans-serif;
+  font-size: calc(1rem * .8125);
+  font-style: normal;
+  font-weight: 700;
+  letter-spacing: 0em;
+  line-height: 1.2em;
+  text-align: center;
+  color: #5f250f;
+  font-feature-settings: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on;
+  text-transform: none;
+  --paragraph-spacing: 20px;
+}
+
+.type-late-shri-rajmani-pathak-smt-ambika- {
+  font-family: "Minion Pro Medium", "Minion Pro Medium Placeholder", sans-serif;
+  font-size: calc(1rem * .75);
+  font-style: normal;
+  font-weight: 500;
+  letter-spacing: 0em;
+  line-height: 1.2em;
+  text-align: center;
+  color: #666;
+  font-feature-settings: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on;
+  text-transform: none;
+  --paragraph-spacing: 2px;
+}
+
+.type-with-immense-joy-and-happiness-the-p {
+  font-family: "Minion Pro Medium", "Minion Pro Medium Placeholder", sans-serif;
+  font-size: calc(1rem * .875);
+  font-style: normal;
+  font-weight: 500;
+  letter-spacing: 0em;
+  line-height: 1.2em;
+  text-align: center;
+  color: #666;
+  font-feature-settings: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on;
+  text-transform: none;
+  --paragraph-spacing: 0px;
+}
+
+.type-akash-detail {
+  font-family: "Gelgira Regular", "Gelgira Regular Placeholder", sans-serif;
+  font-size: calc(1rem * 4);
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: 0em;
+  line-height: 1em;
+  text-align: center;
+  color: #666;
+  font-feature-settings: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on;
+  text-transform: none;
+  --paragraph-spacing: 20px;
+}
+
+.type-g-s-o-shri-rajmani-pathak-smt-ambika {
+  font-family: "Minion Pro Regular", "Minion Pro Regular Placeholder", sans-serif;
+  font-size: calc(1rem * .75);
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: 0em;
+  line-height: 1.2em;
+  text-align: center;
+  color: #666;
+  font-feature-settings: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on;
+  text-transform: none;
+  --paragraph-spacing: 0px;
+}
+
+.type-with {
+  font-family: "Carattere", "Carattere Placeholder", sans-serif;
+  font-size: calc(1rem * 2.0625);
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: 0em;
+  line-height: .8em;
+  text-align: center;
+  color: #666;
+  font-feature-settings: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on;
+  text-transform: none;
+  --paragraph-spacing: 0px;
+}
+
+.type-a-journey-of-celebration {
+  font-family: "Minion Pro Semibold", "Minion Pro Semibold Placeholder", sans-serif;
+  font-size: calc(1rem * 1.75);
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: 0em;
+  line-height: 1.2em;
+  text-align: center;
+  color: #666;
+  font-feature-settings: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on;
+  text-transform: none;
+  --paragraph-spacing: 20px;
+}
+
+.type-mark-your-calendars-we-can-t-wait-to {
+  font-family: "Minion Pro Medium", "Minion Pro Medium Placeholder", sans-serif;
+  font-size: calc(1rem * .9375);
+  font-style: normal;
+  font-weight: 500;
+  letter-spacing: 0em;
+  line-height: 1.2em;
+  text-align: center;
+  color: #666;
+  font-feature-settings: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on;
+  text-transform: none;
+  --paragraph-spacing: 20px;
+}
+
+.type-ring-ceremony {
+  font-family: "Minion Pro Semibold", "Minion Pro Semibold Placeholder", sans-serif;
+  font-size: calc(1rem * .960938);
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: 0em;
+  line-height: 1.2em;
+  text-align: center;
+  color: #ab5626;
+  font-feature-settings: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on;
+  text-transform: none;
+  --paragraph-spacing: 0px;
+}
+
+.type-event-date {
+  font-family: "Minion Pro Semibold", "Minion Pro Semibold Placeholder", sans-serif;
+  font-size: .8rem;
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: 0em;
+  line-height: 1.135em;
+  text-align: center;
+  color: #5f250f;
+  font-feature-settings: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on;
+  text-transform: none;
+  --paragraph-spacing: 20px;
+}
+
+.type-pune-maharashtra {
+  font-family: "Minion Pro Regular", "Minion Pro Regular Placeholder", sans-serif;
+  font-size: .75rem;
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: 0em;
+  line-height: 1.23818em;
+  text-align: center;
+  color: #666;
+  font-feature-settings: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on;
+  text-transform: none;
+  --paragraph-spacing: 20px;
+}
+
+.type-meet-thebride-groom {
+  font-family: "Minion Pro Semibold", "Minion Pro Semibold Placeholder", sans-serif;
+  font-size: calc(1rem * 2.125);
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: 0em;
+  line-height: 1.2em;
+  text-align: center;
+  color: #666;
+  font-feature-settings: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on, "ss01" on;
+  text-transform: none;
+  --paragraph-spacing: 20px;
+}
+
+.type-a-little-glimpse-of {
+  font-family: "Minion Pro Regular", "Minion Pro Regular Placeholder", sans-serif;
+  font-size: calc(1rem * 1.6625);
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: 0em;
+  line-height: 1.2em;
+  text-align: center;
+  color: #666;
+  font-feature-settings: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on;
+  text-transform: none;
+  --paragraph-spacing: 0px;
+}
+
+.type-looking-forward-to-see-you {
+  font-family: "Minion Pro Semibold", "Minion Pro Semibold Placeholder", sans-serif;
+  font-size: calc(1rem * 1.6125);
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: 0em;
+  line-height: 1.2em;
+  text-align: center;
+  color: #666;
+  font-feature-settings: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on;
+  text-transform: none;
+  --paragraph-spacing: 20px;
+}
+
+.type-the-countdownto-forever-begins {
+  font-family: "Minion Pro Semibold", "Minion Pro Semibold Placeholder", sans-serif;
+  font-size: calc(1rem * 1.5);
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: 0em;
+  line-height: 1.2em;
+  text-align: center;
+  color: #666;
+  font-feature-settings: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on;
+  text-transform: none;
+  --paragraph-spacing: 20px;
+}
+
+.type-our-families-are-excited-that-you-ar {
+  font-family: "Minion Pro Medium", "Minion Pro Medium Placeholder", sans-serif;
+  font-size: calc(1rem * .8125);
+  font-style: normal;
+  font-weight: 500;
+  letter-spacing: 0em;
+  line-height: 1.2em;
+  text-align: center;
+  color: #666;
+  font-feature-settings: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on;
+  text-transform: none;
+  --paragraph-spacing: 20px;
+}
+

@@ -1,0 +1,88 @@
+
+/* devanagari */
+@font-face {
+  font-family: 'Noto Serif Devanagari';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("../fonts/bab9ee27c0141b4c.woff2") format('woff2');
+  unicode-range: U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Noto Serif Devanagari';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("../fonts/1cbbef98f0dee4e9.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Noto Serif Devanagari';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("../fonts/418625164348b62f.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* devanagari */
+@font-face {
+  font-family: 'Noto Serif Devanagari';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("../fonts/bab9ee27c0141b4c.woff2") format('woff2');
+  unicode-range: U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Noto Serif Devanagari';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("../fonts/1cbbef98f0dee4e9.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Noto Serif Devanagari';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("../fonts/418625164348b62f.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face { font-family: "Tiro Devanagari Marathi"; src: url("../fonts/69974d81ae5107f6.woff2"); font-display: swap; font-style: normal; font-weight: 400 }
+@font-face { font-family: "Tiro Devanagari Marathi"; src: url("../fonts/0b2033a3a39ef189.woff2"); font-display: swap; font-style: italic; font-weight: 400 }
+@font-face { font-family: "Carattere"; src: url("../fonts/4e621bc542e17249.woff2"); font-style: normal; font-weight: 400 }
+@font-face { font-family: "Gelgira Regular"; src: url("../fonts/55b01ab7932b31de.woff2"); font-display: swap; font-style: normal; font-weight: 400 }
+@font-face { font-family: "Omeliana Regular"; src: url("../fonts/91d320a69a05bcb8.woff2"); font-display: swap; font-style: normal; font-weight: 400 }
+@font-face { font-family: "Minion Pro Bold"; src: url("../fonts/cc8fa34a35bc6e35.woff2"); font-display: swap; font-style: normal; font-weight: 700 }
+@font-face { font-family: "Minion Pro Medium"; src: url("../fonts/2b6c650dccfd1b12.woff2"); font-display: swap; font-style: normal; font-weight: 500 }
+@font-face { font-family: "Minion Pro Regular"; src: url("../fonts/2ec6afb12265edbc.woff2"); font-display: swap; font-style: normal; font-weight: 400 }
+@font-face { font-family: "Minion Pro Semibold"; src: url("../fonts/98916cf470581510.woff2"); font-display: swap; font-style: normal; font-weight: 600 }
+@font-face { font-family: "Inter"; src: url("../fonts/68cf5b575705c54b.woff2"); font-display: swap; font-style: normal; font-weight: 400; unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F }
+@font-face { font-family: "Inter"; src: url("../fonts/af9fa49a46e2b4bb.woff2"); font-display: swap; font-style: normal; font-weight: 400; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116 }
+@font-face { font-family: "Inter"; src: url("../fonts/8d68edfec2489a4c.woff2"); font-display: swap; font-style: normal; font-weight: 400; unicode-range: U+1F00-1FFF }
+@font-face { font-family: "Inter"; src: url("../fonts/3d9aaa88875ebe3c.woff2"); font-display: swap; font-style: normal; font-weight: 400; unicode-range: U+0370-03FF }
+@font-face { font-family: "Inter"; src: url("../fonts/88f8b52e9e88c833.woff2"); font-display: swap; font-style: normal; font-weight: 400; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF }
+@font-face { font-family: "Inter"; src: url("../fonts/362b168da82d69bc.woff2"); font-display: swap; font-style: normal; font-weight: 400; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD }
+@font-face { font-family: "Inter"; src: url("../fonts/f2207c07c5ac395d.woff2"); font-display: swap; font-style: normal; font-weight: 400; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB }
+@font-face { font-family: "Noto Serif Devanagari Placeholder"; src: local("Times New Roman"); ascent-override: 78.03%; descent-override: 52.44%; line-gap-override: 0.00%; size-adjust: 119.19% }
+@font-face { font-family: "Tiro Devanagari Marathi Placeholder"; src: local("Times New Roman"); ascent-override: 67.63%; descent-override: 21.95%; line-gap-override: 29.56%; size-adjust: 111.64% }
+@font-face { font-family: "Gelgira Regular Placeholder"; src: local("Arial"); ascent-override: 78.97%; descent-override: 26.32%; line-gap-override: 10.53%; size-adjust: 94.97% }
+@font-face { font-family: "Omeliana Regular Placeholder"; src: local("Arial"); ascent-override: 114.38%; descent-override: 110.02%; line-gap-override: 78.09%; size-adjust: 88.54% }
+@font-face { font-family: "Minion Pro Bold Placeholder"; src: local("Arial"); ascent-override: 77.32%; descent-override: 29.04%; line-gap-override: 21.27%; size-adjust: 94.02% }
+@font-face { font-family: "Minion Pro Medium Placeholder"; src: local("Arial"); ascent-override: 79.77%; descent-override: 29.95%; line-gap-override: 21.94%; size-adjust: 91.14% }
+@font-face { font-family: "Minion Pro Regular Placeholder"; src: local("Arial"); ascent-override: 80.31%; descent-override: 30.16%; line-gap-override: 22.09%; size-adjust: 90.52% }
+@font-face { font-family: "Minion Pro Semibold Placeholder"; src: local("Arial"); ascent-override: 78.38%; descent-override: 29.43%; line-gap-override: 21.56%; size-adjust: 92.76% }
+@font-face { font-family: "Inter Placeholder"; src: local("Arial"); ascent-override: 89.79%; descent-override: 22.36%; line-gap-override: 0.00%; size-adjust: 107.89% }
+
